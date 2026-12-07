@@ -51,6 +51,7 @@
 | [0118-pascals-triangle](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0179-largest-number) |
@@ -176,6 +177,7 @@
 | [0070-climbing-stairs](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/revanthbalajiysd-max/leetcode_solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
